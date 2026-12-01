@@ -49,6 +49,9 @@ func (s *Stack) remove() (string, error) {
 	return elem, nil
 }
 
+// peek не нужен решению, но оставлен для полноты стека (см. readme)
+//
+//nolint:unused
 func (s *Stack) peek() (string, error) {
 	if len(s.data) < 1 {
 		return "", errors.New("wrong operation, size < 1")

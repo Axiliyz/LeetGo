@@ -69,7 +69,7 @@ import (
 	"fmt"
 )
 
-var ErrEmptyStack = errors.New("Stack is empty")
+var ErrEmptyStack = errors.New("stack is empty")
 
 type MinStack[T cmp.Ordered] struct {
 	data []T

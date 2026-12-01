@@ -29,7 +29,7 @@ func NewLinkedList[T cmp.Ordered]() *LinkedList[T] {
 }
 
 func (l *LinkedList[T]) Append(val T) {
-	defer func() {l.Length++}()
+	defer func() { l.Length++ }()
 	newNode := NewListNode(val)
 	if l.Head == nil {
 		l.Head = newNode
@@ -41,7 +41,7 @@ func (l *LinkedList[T]) Append(val T) {
 }
 
 func (l *LinkedList[T]) Remove() error {
-	defer func() {l.Length--}()
+	defer func() { l.Length-- }()
 	if l.Length < 1 {
 		return errors.New("List is empty")
 	} else if l.Length == 1 {
@@ -58,7 +58,7 @@ func (l *LinkedList[T]) Remove() error {
 	return nil
 }
 
-func (l *LinkedList[T]) Reverse() error{
+func (l *LinkedList[T]) Reverse() error {
 	if l.Length < 2 {
 		return nil
 	}

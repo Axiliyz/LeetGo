@@ -20,10 +20,10 @@ func mergeTwoLists[T cmp.Ordered](list1 *LinkedList[T], list2 *LinkedList[T]) *L
 
 	if i1 != nil {
 		res.Tail.Next = i1
-		res.Tail = list1.Tail 
+		res.Tail = list1.Tail
 	} else if i2 != nil {
 		res.Tail.Next = i2
-		res.Tail = list2.Tail 
+		res.Tail = list2.Tail
 	}
 	res.Length = list1.Length + list2.Length
 	return res

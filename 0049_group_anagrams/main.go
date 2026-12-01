@@ -6,19 +6,19 @@ import (
 )
 
 func groupAnagrams(strs []string) [][]string {
-    groups := make(map[string][]string, len(strs))
-    for _, s := range strs {
-        b := []byte(s)
-        sort.Slice(b, func(i, j int) bool { return b[i] < b[j] })
-        key := string(b)
-        groups[key] = append(groups[key], s)
-    }
-    res := make([][]string, 0, len(strs))
-    for _, v := range groups {
-        res = append(res, v)
-    }
+	groups := make(map[string][]string, len(strs))
+	for _, s := range strs {
+		b := []byte(s)
+		sort.Slice(b, func(i, j int) bool { return b[i] < b[j] })
+		key := string(b)
+		groups[key] = append(groups[key], s)
+	}
+	res := make([][]string, 0, len(strs))
+	for _, v := range groups {
+		res = append(res, v)
+	}
 
-    return res
+	return res
 }
 
 func main() {
